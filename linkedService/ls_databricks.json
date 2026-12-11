@@ -1,0 +1,14 @@
+{
+	"name": "ls_databricks",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405610041643330.10.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/e077fca8-cc7e-42c0-961a-6e4a3d7e14b0/resourceGroups/RG_HRProj/providers/Microsoft.Databricks/workspaces/db_hrproj",
+			"existingClusterId": "1123-174940-om9kwsde"
+		}
+	}
+}

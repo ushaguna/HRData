@@ -1,0 +1,16 @@
+{
+	"name": "adfhrproj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1d2d3fbb-28b6-454a-b34e-3b111b989c8a",
+		"tenantId": "d93d900f-e689-4e5d-b4c6-3edbc77cce2c"
+	}
+}
